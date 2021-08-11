@@ -5,5 +5,30 @@
 - Cities
 - Countries
 
+### Table structure
+
+**cities**
+- name
+- code
+- state_id
+- country_id
+- Latitude
+- Longitude
+
+**regions**
+- name
+- code
+- country_id
+
+**countries**
+- name
+- code
+- planet_id
+
+**planets**
+- name
+- code
+
+
 
 
